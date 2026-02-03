@@ -1,0 +1,4 @@
+{
+  "origins": ["https://papito.qa", "https://arc.fernandopapito.com"],
+  "originsRegex": ["https://.*\\.vercel\\.app"]
+}
