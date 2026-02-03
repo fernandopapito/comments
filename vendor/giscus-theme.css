@@ -1,0 +1,107 @@
+/* Giscus Theme - Design System v3.0 Arc */
+main {
+  /* Canvas (Backgrounds) */
+  --color-canvas-default: #1e1c22;
+  --color-canvas-overlay: #1e1c22;
+  --color-canvas-inset: #18181b;
+  --color-canvas-subtle: #18161a;
+
+  /* Text */
+  --color-fg-default: #d4d4d8;
+  --color-fg-muted: #a1a1aa;
+  --color-fg-subtle: #71717a;
+  --color-fg-on-emphasis: #0f0d12;
+
+  /* Borders */
+  --color-border-default: rgba(63, 63, 70, 0.5);
+  --color-border-muted: rgba(63, 63, 70, 0.3);
+
+  /* Accent (Primary Violet) */
+  --color-accent-fg: #a78bfa;
+  --color-accent-emphasis: #c4b5fd;
+  --color-accent-muted: rgba(139, 92, 246, 0.12);
+  --color-accent-subtle: rgba(139, 92, 246, 0.08);
+
+  /* Buttons */
+  --color-btn-primary-bg: #a78bfa;
+  --color-btn-primary-text: #0f0d12;
+  --color-btn-primary-hover-bg: #c4b5fd;
+  --color-btn-primary-border: transparent;
+  --color-btn-primary-selected-bg: #8b5cf6;
+
+  /* Disabled Primary */
+  --color-btn-primary-disabled-bg: #a78bfa;
+  --color-btn-primary-disabled-text: #0f0d12;
+  --color-btn-primary-disabled-border: transparent;
+  
+  --color-btn-bg: #27242c;
+  --color-btn-border: rgba(63, 63, 70, 0.5);
+  --color-btn-hover-bg: #32303a;
+  --color-btn-hover-border: rgba(63, 63, 70, 0.7);
+
+  /* Neutral */
+  --color-neutral-muted: rgba(63, 63, 70, 0.3);
+  --color-neutral-subtle: rgba(63, 63, 70, 0.15);
+
+  /* Timeline */
+  --color-timeline-badge-bg: #27242c;
+
+  /* Header */
+  --color-header-bg: #18161a;
+  --color-header-border: rgba(63, 63, 70, 0.5);
+
+  /* Primer specific */
+  --color-primer-border-active: #a78bfa;
+  --color-primer-shadow-inset: inset 0 1px 0 rgba(0, 0, 0, 0.2);
+
+  /* Scrollbar */
+  --color-prettylights-syntax-comment: #71717a;
+}
+
+/* Submit Button - SEMPRE estilo primário do DS */
+button[type="submit"],
+button[type="submit"].btn,
+button[type="submit"].btn-primary,
+form button[type="submit"] {
+  background-color: var(--color-btn-primary-bg) !important;
+  color: var(--color-btn-primary-text) !important;
+  border-color: var(--color-btn-primary-border) !important;
+  border-radius: 12px !important;
+  min-height: 40px !important;
+  padding: 8px 16px !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+  transition: background-color 0.15s ease, opacity 0.15s ease !important;
+}
+
+button[type="submit"]:hover,
+button[type="submit"].btn:hover,
+form button[type="submit"]:hover {
+  background-color: var(--color-btn-primary-hover-bg) !important;
+  color: var(--color-btn-primary-text) !important;
+  box-shadow: none !important;
+}
+
+button[type="submit"]:disabled,
+button[type="submit"].btn:disabled,
+form button[type="submit"]:disabled,
+button[type="submit"][disabled] {
+  background-color: var(--color-btn-primary-disabled-bg) !important;
+  color: var(--color-btn-primary-disabled-text) !important;
+  border-color: var(--color-btn-primary-disabled-border) !important;
+  opacity: 0.6 !important;
+  cursor: not-allowed !important;
+  box-shadow: none !important;
+}
+
+button[type="submit"]:focus,
+button[type="submit"]:focus-visible {
+  outline: 2px solid var(--color-accent-fg) !important;
+  outline-offset: 2px !important;
+  box-shadow: none !important;
+}
+
+button[type="submit"]:active {
+  background-color: var(--color-btn-primary-selected-bg) !important;
+  box-shadow: none !important;
+}
